@@ -16,7 +16,7 @@ import { useCartStore } from '@/store';
 import { cn, formatPrice } from '@/lib/utils';
 import { useToast } from '@/hooks/useToast';
 
-const API_URL = 'https://your-railway-url.up.railway.app';
+const API_URL = 'https://sams-kitchen-website1-production.up.railway.app';
 
 const deliveryAreas = [
   { value: '', label: 'Select your area', charge: 0 },
