@@ -16,6 +16,8 @@ import { useCartStore } from '@/store';
 import { cn, formatPrice } from '@/lib/utils';
 import { useToast } from '@/hooks/useToast';
 
+const API_URL = 'https://your-railway-url.up.railway.app';
+
 const deliveryAreas = [
   { value: '', label: 'Select your area', charge: 0 },
   { value: 'Downtown', label: 'Downtown (Rs 150)', charge: 150 },
@@ -101,7 +103,7 @@ export function Checkout() {
       };
 
       // Send to backend
-      const response = await fetch('/api/orders', {
+      const response = await fetch(`${API_URL}/api/orders`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
